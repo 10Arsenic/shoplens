@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "shoplens",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "C:\\Users\\smart\\OneDrive\\Documents\\PROJECTS\\shoplens\\node_modules\\vite\\bin\\vite.js",
+        "C:\\Users\\smart\\OneDrive\\Documents\\PROJECTS\\shoplens",
+        "--port",
+        "5180",
+        "--strictPort"
+      ],
+      "port": 5180
+    }
+  ]
+}
